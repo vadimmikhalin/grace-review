@@ -106,18 +106,17 @@
       <div class="container hero__grid">
         <div class="hero__copy">
           <h1 id="hero-title">Церковь <em>«Благодать»</em></h1>
-          <p class="hero__lead">Место, где можно вместе<br>задавать вопросы и находить ответы</p>
 
-          <div class="hero__actions">
-            <a class="button" href="#visit">
-              Прийти в воскресенье
-              <svg aria-hidden="true"><use href="#i-arrow"></use></svg>
-            </a>
-            <a class="button-link" href="https://www.youtube.com/watch?v=4Xe0V99PqxU" target="_blank" rel="noopener" data-video-id="4Xe0V99PqxU" data-video-title="Как всё начиналось" data-video-meta="Фильм о церкви · 17:07">
-              Смотреть фильм
+          <a class="film-ticket" href="https://www.youtube.com/watch?v=4Xe0V99PqxU" target="_blank" rel="noopener" data-video-id="4Xe0V99PqxU" data-video-title="Как всё начиналось" data-video-meta="Фильм о церкви · 17:07">
+            <span class="film-ticket__play">
               <svg aria-hidden="true"><use href="#i-play"></use></svg>
-            </a>
-          </div>
+            </span>
+            <span class="film-ticket__text">
+              <span class="film-ticket__label">Фильм о церкви</span>
+              <span class="film-ticket__name">Как всё начиналось</span>
+            </span>
+            <span class="film-ticket__time">17:07</span>
+          </a>
 
           <ul class="hero__facts" aria-label="Время и адрес">
             <li>
@@ -135,23 +134,12 @@
           <figure class="hero__photo">
             <img src="assets/img/hero-gathering-800.webp"
                  srcset="assets/img/hero-gathering-480.webp 480w, assets/img/hero-gathering-800.webp 800w"
-                 sizes="(max-width: 900px) 92vw, 48vw"
+                 sizes="(max-width: 900px) 92vw, 681px"
                  width="800" height="451"
                  alt="Люди разных возрастов на встрече церкви «Благодать» в светлом зале"
                  fetchpriority="high">
-            <figcaption>Одна из наших встреч · Тамбов</figcaption>
           </figure>
 
-          <a class="film-ticket" href="https://www.youtube.com/watch?v=4Xe0V99PqxU" target="_blank" rel="noopener" data-video-id="4Xe0V99PqxU" data-video-title="Как всё начиналось" data-video-meta="Фильм о церкви · 17:07">
-            <span class="film-ticket__play">
-              <svg aria-hidden="true"><use href="#i-play"></use></svg>
-            </span>
-            <span class="film-ticket__text">
-              <span class="film-ticket__label">Фильм о церкви</span>
-              <span class="film-ticket__name">Как всё начиналось</span>
-            </span>
-            <span class="film-ticket__time">17:07</span>
-          </a>
         </div>
       </div>
     </section>
@@ -161,7 +149,7 @@
         <figure class="pledge__figure">
           <svg class="pledge__quote" aria-hidden="true"><use href="#i-quote"></use></svg>
           <blockquote>
-            <p>«Благодать» — это люди, которые вам рады.</p>
+            <p>«Благодать» — это люди,<br>которые вам рады.</p>
           </blockquote>
           <figcaption>
             <a href="https://t.me/grace4tambov/124" target="_blank" rel="noopener">Telegram-канал церкви <svg aria-hidden="true"><use href="#i-external"></use></svg></a>
@@ -539,19 +527,20 @@
                 <span>Евангелие от Иоанна</span>
                 <span class="series__count">18 <svg aria-hidden="true"><use href="#i-external"></use></svg></span>
               </a>
+              <span class="series__sep" aria-hidden="true">|</span>
               <a href="https://youtube.com/playlist?list=PLW711Hih8jETXZqcH9Dy7r4YaB1z8SlKS" target="_blank" rel="noopener">
                 <span>Филиппийцам</span>
                 <span class="series__count">15 <svg aria-hidden="true"><use href="#i-external"></use></svg></span>
               </a>
+              <span class="series__end">
+                <span class="series__sep" aria-hidden="true">|</span>
+                <a class="button button--outline series__all" href="https://www.youtube.com/@GraceChurchTambov" target="_blank" rel="noopener">
+                  Все проповеди на YouTube
+                  <svg aria-hidden="true"><use href="#i-external"></use></svg>
+                </a>
+              </span>
             </div>
           </div>
-        </div>
-
-        <div class="sermons__footer">
-          <a class="button button--outline" href="https://www.youtube.com/@GraceChurchTambov" target="_blank" rel="noopener">
-            Все проповеди на YouTube
-            <svg aria-hidden="true"><use href="#i-external"></use></svg>
-          </a>
         </div>
       </div>
     </section>
@@ -584,10 +573,14 @@
           </div>
 
           <figure class="visit__map">
-            <a href="https://yandex.ru/maps/?text=%D0%A2%D0%B0%D0%BC%D0%B1%D0%BE%D0%B2%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%93%D0%B5%D1%80%D0%BE%D0%B5%D0%B2%20%D0%94%D0%B5%D1%81%D0%B0%D0%BD%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%2C%2039" target="_blank" rel="noopener" aria-label="Открыть адрес церкви в Яндекс.Картах">
-              <img src="assets/img/map-tambov-1100.webp" width="1100" height="760" loading="lazy" alt="Карта: улица Героев Десантников, 39 в Тамбове, отмечена церковь «Благодать»">
-            </a>
-            <figcaption>Карта: © участники <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></figcaption>
+            <div class="visit__map-stage">
+              <img id="visit-map-image" class="visit__map-image" src="assets/img/map-yandex-17.webp" width="650" height="450" loading="lazy" data-map-zoom="17" alt="Яндекс Карта: улица Героев Десантников, 39 в Тамбове, отмечена церковь «Благодать»">
+              <div class="visit__map-controls" role="group" aria-label="Масштаб карты">
+                <button class="visit__map-zoom" type="button" data-map-action="in" aria-label="Приблизить карту" aria-controls="visit-map-image">+</button>
+                <button class="visit__map-zoom" type="button" data-map-action="out" aria-label="Отдалить карту" aria-controls="visit-map-image">−</button>
+              </div>
+            </div>
+            <figcaption>Карта: <a href="https://yandex.ru/legal/maps_termsofuse/" target="_blank" rel="noopener">© Яндекс</a></figcaption>
           </figure>
         </div>
 
