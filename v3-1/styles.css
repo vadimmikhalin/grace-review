@@ -432,7 +432,9 @@ main p a:not(.button):not(.link-arrow):not(.link-inline) {
 .mobile-menu > summary {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: .45rem;
+  min-width: 40px;
   min-height: 40px;
   padding: .6rem .7rem;
   border: 1px solid var(--line-dark);
@@ -2701,8 +2703,8 @@ main p a:not(.button):not(.link-arrow):not(.link-inline) {
 }
 
 @media (max-width: 380px) {
-  .brand__place {
-    display: none;
+  .site-header__inner {
+    gap: .5rem;
   }
 
   .hero h1 {

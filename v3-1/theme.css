@@ -1567,6 +1567,10 @@ main p a:not(.button):not(.link-arrow):not(.link-inline) {
 }
 
 @media (max-width: 380px) {
+  .site-header__inner {
+    gap: .5rem;
+  }
+
   .hero {
     padding-top: 2.4rem;
   }

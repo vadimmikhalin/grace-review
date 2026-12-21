@@ -432,7 +432,9 @@ main p a:not(.button):not(.link-arrow):not(.link-inline) {
 .mobile-menu > summary {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: .45rem;
+  min-width: 40px;
   min-height: 40px;
   padding: .6rem .7rem;
   border: 1px solid var(--line-dark);
@@ -2398,10 +2400,11 @@ main .section h2 em::after {
   }
 
   .hero__copy {
-    padding-bottom: 0;
+    display: contents;
   }
 
   .hero h1 {
+    order: 1;
     max-width: 10.5ch;
   }
 
@@ -2410,12 +2413,29 @@ main .section h2 em::after {
   }
 
   .hero__visual {
+    order: 2;
     padding: 0 0 0 1.1rem;
   }
 
   .film-ticket {
+    order: 3;
     bottom: 0;
     left: 0;
+    margin-top: 0;
+  }
+
+  .hero__facts {
+    order: 4;
+    margin-top: 0;
+  }
+
+  .hero__grid {
+    row-gap: 1.5rem;
+    padding-top: 1.25rem;
+  }
+
+  .series__end {
+    margin-left: 0;
   }
 
   .section-head {
@@ -2854,8 +2874,8 @@ main .section h2 em::after {
 }
 
 @media (max-width: 380px) {
-  .brand__place {
-    display: none;
+  .site-header__inner {
+    gap: .5rem;
   }
 
   .hero h1 {
